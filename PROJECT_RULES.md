@@ -1,6 +1,6 @@
 # TRIPORA – PROJECT DEVELOPMENT RULES
-
 ## 1. PROJECT OVERVIEW
+
 Project name: Tripora
 Industry: Travel and Tourism
 Tagline: Travel beyond the ordinary.
